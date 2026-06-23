@@ -1,0 +1,5 @@
+scrapy>=2.8,<3.0
+scrapy-playwright==0.0.47
+playwright>=1.40.0
+pandas>=2.0
+openpyxl>=3.0
